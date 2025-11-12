@@ -1,0 +1,14 @@
+                       title             directors  ...                       genres decade
+0        Along Came a Spider        [Lee Tamahori]  ...            [Drama, Thriller]   2000
+1               The Waterboy        [Frank Coraci]  ...              [Comedy, Sport]   1990
+2        Power Rangers Turbo                    []  ...  [Action, Adventure, Family]   1990
+3            Kurt & Courtney     [Nick Broomfield]  ...  [Crime, Documentary, Music]   1990
+4    Wet Hot American Summer          [David Wain]  ...            [Comedy, Romance]   2000
+..                       ...                   ...  ...                          ...    ...
+499        Y Tu Mamá También      [Alfonso Cuarón]  ...                      [Drama]   2000
+500               The Tuxedo       [Kevin Donovan]  ...     [Action, Comedy, Sci-Fi]   2000
+501                   Prince         [Lekh Tandon]  ...           [Musical, Romance]   1960
+502          Pan's Labyrinth  [Guillermo del Toro]  ...        [Drama, Fantasy, War]   2000
+503        The Great Gambler      [Shakti Samanta]  ...     [Action, Crime, Romance]   1970
+
+[504 rows x 5 columns]

@@ -2,7 +2,7 @@ import csv
 #otevru soubor, delimiter je tab
 with open('netflix_titles.tsv', encoding='utf-8') as file:
     data = csv.DictReader(file, delimiter="\t")
-#vytvorim prazdny seznam    
+#vytvorim prazdny seznam     
     output_data = []
 
 #kazdy radek je ted slovnik
@@ -20,3 +20,4 @@ with open('netflix_titles.tsv', encoding='utf-8') as file:
 #nasypu novy slovnik do noveho souboru
 with open('hy_output_PY.json', mode='w', encoding='utf-8') as output_file:
     print(output_data, file=output_file)
+    
